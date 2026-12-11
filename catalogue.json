@@ -1,0 +1,1484 @@
+{
+  "schema": 1,
+  "publishedAt": "2026-12-11T08:54:49Z",
+  "engines": {
+    "ollama": {
+      "minVersion": "0.30.0",
+      "version": "0.40.11",
+      "windowsAmd64": {
+        "url": "https://github.com/ollama/ollama/releases/download/v0.40.11/ollama-windows-amd64.zip",
+        "sha256": "bda4a493ba8a7c24d57263cd843cd68cee84f44aed4299eeed532acad7eda12a",
+        "sizeBytes": 1586356606
+      }
+    },
+    "llamaCpp": {
+      "version": "b11887",
+      "variants": {
+        "cuda": [
+          {
+            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b11887/llama-b11887-bin-win-cuda-13.4-x64.zip",
+            "sha256": "949236db4ebce8960e7ea3dbd60f346ddef9aede1693507d2093adbdad6b08a8",
+            "sizeBytes": 164709492
+          },
+          {
+            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b11887/cudart-llama-bin-win-cuda-13.4-x64.zip",
+            "sha256": "738f8c251ac22b70c3ae6f83a10cf222725df0395246a2cf58f32bdb85fbe668",
+            "sizeBytes": 423535356
+          }
+        ],
+        "vulkan": [
+          {
+            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b11887/llama-b11887-bin-win-vulkan-x64.zip",
+            "sha256": "21aacee44771431a4d13a66988e31a65207aefb9c74b9098b2100e597cbe6cc9",
+            "sizeBytes": 37039849
+          }
+        ],
+        "cpu": [
+          {
+            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b11887/llama-b11887-bin-win-cpu-x64.zip",
+            "sha256": "cf6a48560e0c32baf875f0b84ac578b111e16115ccf2382836489b5e268809c4",
+            "sizeBytes": 24219283
+          }
+        ]
+      }
+    }
+  },
+  "models": [
+    {
+      "id": "qwen3.5-35b",
+      "label": "Qwen3.5 35B-A3B",
+      "recommended": {
+        "temperature": 1,
+        "topP": 0.95,
+        "source": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B/blob/main/generation_config.json"
+      },
+      "role": "conversation",
+      "validatedAt": "2026-10-25",
+      "sizeBytes": 22069592181,
+      "contextTokens": 65536,
+      "minVramGiB": 10,
+      "minRamGiB": 24,
+      "memory": {
+        "vramGiB": 13.9,
+        "ramGiB": 9.4
+      },
+      "minEngineVersion": "0.30.0",
+      "license": {
+        "spdx": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      },
+      "note": "Modèle conseillé. Déborde en RAM sur 16 Go de VRAM : premier tour de 13 s environ.",
+      "ollama": {
+        "name": "qwen3.5:35b",
+        "digest": "72aac7c28be8ff9b81c2a270eb489c88e6d822a76ec0cb7bf34d965768848567",
+        "previousDigests": []
+      },
+      "gguf": {
+        "repo": "unsloth/Qwen3.5-35B-A3B-GGUF",
+        "quantization": "Q4_K_M",
+        "files": [
+          {
+            "url": "https://huggingface.co/unsloth/Qwen3.5-35B-A3B-GGUF/resolve/bc014a17be43adabd7066b7a86075ff935c6a4e2/Qwen3.5-35B-A3B-Q4_K_M.gguf",
+            "sha256": "3b46d1066bc91cc2d613e3bc22ce691dd77e6f0d33c9060690d24ce6de494375",
+            "sizeBytes": 22016023168
+          }
+        ]
+      },
+      "tier": "vram16-ram32",
+      "measurement": {
+        "status": "measured",
+        "machine": "RTX 5070 Ti 16 Go, 32 Go DDR5",
+        "at": "2026-10-25"
+      },
+      "quantization": "Q4_K_M"
+    },
+    {
+      "id": "qwen3-coder-30b",
+      "label": "Qwen3 Coder 30B-A3B",
+      "recommended": {
+        "temperature": 0.7,
+        "topP": 0.8,
+        "source": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/main/generation_config.json"
+      },
+      "role": "conversation",
+      "validatedAt": "2026-10-25",
+      "sizeBytes": 18556700761,
+      "contextTokens": 65536,
+      "minVramGiB": 10,
+      "minRamGiB": 24,
+      "memory": {
+        "vramGiB": 14.6,
+        "ramGiB": 10.7
+      },
+      "minEngineVersion": "0.30.0",
+      "license": {
+        "spdx": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      },
+      "agenticCoding": "good",
+      "note": "Read, Edit et Bash mesurés avec Claude Code. Déborde en RAM sur 16 Go de VRAM : premier tour de 10 s.",
+      "ollama": {
+        "name": "qwen3-coder:30b",
+        "digest": "06c1097efce0431c2045fe7b2e5108366e43bee1b4603a7aded8f21689e90bca",
+        "previousDigests": []
+      },
+      "gguf": {
+        "repo": "ggml-org/Qwen3-Coder-30B-A3B-Instruct-GGUF",
+        "quantization": "Q4_K_M",
+        "files": [
+          {
+            "url": "https://huggingface.co/ggml-org/Qwen3-Coder-30B-A3B-Instruct-GGUF/resolve/0ca51122012fe4a20dc82988ee58780b008ce4e3/Qwen3-Coder-30B-A3B-Instruct-Q4_K_M.gguf",
+            "sha256": "f6050b4da22869aa3fb9d94bb3314e9fc5a027d4741c1f97761c387d6b2b2335",
+            "sizeBytes": 17988419552
+          }
+        ]
+      },
+      "tier": "vram16-ram32",
+      "measurement": {
+        "status": "measured",
+        "machine": "RTX 5070 Ti 16 Go, 32 Go DDR5",
+        "at": "2026-10-25"
+      },
+      "quantization": "Q4_K_M"
+    },
+    {
+      "id": "gpt-oss-20b",
+      "label": "gpt-oss 20B",
+      "role": "conversation",
+      "validatedAt": "2026-10-25",
+      "sizeBytes": 13793441566,
+      "contextTokens": 65536,
+      "minVramGiB": 8,
+      "minRamGiB": 16,
+      "memory": {
+        "vramGiB": 12.8,
+        "ramGiB": 0
+      },
+      "minEngineVersion": "0.30.0",
+      "license": {
+        "spdx": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      },
+      "agenticCoding": "good",
+      "note": "Tient en 16 Go de VRAM : premier tour de 3 s. Titre de session lent (raisonnement).",
+      "ollama": {
+        "name": "gpt-oss:20b",
+        "digest": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe",
+        "previousDigests": []
+      },
+      "gguf": {
+        "repo": "ggml-org/gpt-oss-20b-GGUF",
+        "quantization": "MXFP4",
+        "files": [
+          {
+            "url": "https://huggingface.co/ggml-org/gpt-oss-20b-GGUF/resolve/15dcfc7e7c608c6161507211ed43c5b590801b4b/gpt-oss-20b-MXFP4.gguf",
+            "sha256": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901",
+            "sizeBytes": 12109566624
+          }
+        ]
+      },
+      "tier": "vram16-ram32",
+      "measurement": {
+        "status": "measured",
+        "machine": "RTX 5070 Ti 16 Go, 32 Go DDR5",
+        "at": "2026-10-25"
+      },
+      "quantization": "MXFP4"
+    },
+    {
+      "id": "qwen3.8-27b",
+      "label": "Qwen3.8 27B",
+      "recommended": {
+        "temperature": 1,
+        "topP": 0.95,
+        "source": "https://huggingface.co/Qwen/Qwen3.8-27B/blob/main/generation_config.json"
+      },
+      "role": "conversation",
+      "validatedAt": "2026-11-10",
+      "sizeBytes": 17741872154,
+      "contextTokens": 65536,
+      "minVramGiB": 10,
+      "minRamGiB": 24,
+      "memory": {
+        "vramGiB": 10.5,
+        "ramGiB": 11.4
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      },
+      "agenticCoding": "good",
+      "note": "Capable mais lent (modèle dense) : 3,9 jetons/s, 117 s pour la tâche du banc. Pour les tâches longues. RAM mesurée Orbit ouvert (+0,8 Go).",
+      "tier": "vram24",
+      "measurement": {
+        "status": "measured",
+        "machine": "RTX 5070 Ti 16 Go, 32 Go DDR5",
+        "at": "2026-11-10"
+      },
+      "quantization": "Q4_K_M",
+      "ollama": {
+        "name": "qwen3.8:27b",
+        "digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+        "previousDigests": []
+      },
+      "gguf": {
+        "repo": "unsloth/Qwen3.8-27B-GGUF",
+        "quantization": "UD-Q4_K_M",
+        "files": [
+          {
+            "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/resolve/43f522df59109a037f64f1e29ab1eff5c00e8e1e/Qwen3.8-27B-UD-Q4_K_M.gguf",
+            "sha256": "322e194ff79741c7baa497c240f677f54b201b0efab44ca8e50f122b39123482",
+            "sizeBytes": 16464440224
+          }
+        ]
+      }
+    },
+    {
+      "id": "qwen3.5-4b",
+      "label": "Qwen3.5 4B",
+      "role": "conversation",
+      "validatedAt": "2026-12-11",
+      "sizeBytes": 2740937888,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 6,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 5.1
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      },
+      "note": "Petit modèle pour une carte de 8 Go.",
+      "tier": "vram8",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-12-11"
+      },
+      "quantization": "Q4_K_M",
+      "gguf": {
+        "repo": "unsloth/Qwen3.5-4B-GGUF",
+        "quantization": "Q4_K_M",
+        "files": [
+          {
+            "url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q4_K_M.gguf",
+            "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+            "sizeBytes": 2740937888
+          }
+        ]
+      }
+    },
+    {
+      "id": "gemma-4-e4b",
+      "label": "Gemma 4 E4B",
+      "recommended": {
+        "temperature": 1,
+        "topP": 0.95,
+        "source": "https://huggingface.co/google/gemma-4-E4B-it/blob/main/generation_config.json"
+      },
+      "role": "conversation",
+      "validatedAt": "2026-12-11",
+      "sizeBytes": 4977171584,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 7,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 6.9
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      },
+      "note": "Petit modèle pour une carte de 8 Go.",
+      "tier": "vram8",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-12-11"
+      },
+      "quantization": "Q4_K_M",
+      "gguf": {
+        "repo": "unsloth/gemma-4-E4B-it-GGUF",
+        "quantization": "Q4_K_M",
+        "files": [
+          {
+            "url": "https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF/resolve/bfc15c382204943c3a8fff0c750b94ae2364d7a3/gemma-4-E4B-it-Q4_K_M.gguf",
+            "sha256": "85a896a047553e842f25297ee5b031d64ff30147d9c4af17b1e4b394cd1fab87",
+            "sizeBytes": 4977171584
+          }
+        ]
+      }
+    },
+    {
+      "id": "nemotron-3.5-bolt-e4b",
+      "label": "Nemotron 3.5 Bolt E4B",
+      "recommended": {
+        "temperature": 1,
+        "topP": 0.95,
+        "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16/blob/main/generation_config.json"
+      },
+      "role": "conversation",
+      "validatedAt": "2026-12-11",
+      "sizeBytes": 5060482240,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 7,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 7
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "OpenMDW-1.1",
+        "url": "https://openmdw.ai/license/1-1/"
+      },
+      "note": "Dérivé de Gemma 4 E4B par NVIDIA.",
+      "tier": "vram8",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-12-11"
+      },
+      "quantization": "UD-Q4_K_XL",
+      "gguf": {
+        "repo": "unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF",
+        "quantization": "UD-Q4_K_XL",
+        "files": [
+          {
+            "url": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF/resolve/b738967d6da3441a7d1c71fcec15e49e32e16ecd/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf",
+            "sha256": "84ff34f5834b929043f5ae74799e8d562d4056998f6a5923ceb44831e8ad84d6",
+            "sizeBytes": 5060482240
+          }
+        ]
+      }
+    },
+    {
+      "id": "gemma-4-12b",
+      "label": "Gemma 4 12B",
+      "recommended": {
+        "temperature": 1,
+        "topP": 0.95,
+        "source": "https://huggingface.co/google/gemma-4-12B-it/blob/main/generation_config.json"
+      },
+      "role": "conversation",
+      "validatedAt": "2026-12-11",
+      "sizeBytes": 6716356800,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 8,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 7.6
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      },
+      "note": "Version QAT (entraînée pour le 4 bits).",
+      "tier": "vram24",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-12-11"
+      },
+      "quantization": "UD-Q4_K_XL",
+      "gguf": {
+        "repo": "unsloth/gemma-4-12B-it-qat-GGUF",
+        "quantization": "UD-Q4_K_XL",
+        "files": [
+          {
+            "url": "https://huggingface.co/unsloth/gemma-4-12B-it-qat-GGUF/resolve/980b060c40a8539ac159e0501a3e0f66a6365af3/gemma-4-12B-it-qat-UD-Q4_K_XL.gguf",
+            "sha256": "90fd44e29e0d7cffeb0fd00dc73cfdab9ed0b0e95306ecf7821ea634c940c370",
+            "sizeBytes": 6716356800
+          }
+        ]
+      }
+    },
+    {
+      "id": "qwen3.5-9b",
+      "label": "Qwen3.5 9B",
+      "role": "conversation",
+      "validatedAt": "2026-12-11",
+      "sizeBytes": 5680522464,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 8,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 7.8
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      },
+      "tier": "vram24",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-12-11"
+      },
+      "quantization": "Q4_K_M",
+      "gguf": {
+        "repo": "unsloth/Qwen3.5-9B-GGUF",
+        "quantization": "Q4_K_M",
+        "files": [
+          {
+            "url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/3885219b6810b007914f3a7950a8d1b469d598a5/Qwen3.5-9B-Q4_K_M.gguf",
+            "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+            "sizeBytes": 5680522464
+          }
+        ]
+      }
+    },
+    {
+      "id": "ornith-1.0-9b",
+      "label": "Ornith 1.0 9B",
+      "role": "conversation",
+      "validatedAt": "2026-12-11",
+      "sizeBytes": 5701067872,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 8,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 7.8
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "MIT",
+        "url": "https://opensource.org/license/mit"
+      },
+      "note": "Dérivé de Qwen3.5 9B.",
+      "tier": "vram24",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-12-11"
+      },
+      "quantization": "Q4_K_M",
+      "gguf": {
+        "repo": "unsloth/Ornith-1.0-9B-GGUF",
+        "quantization": "Q4_K_M",
+        "files": [
+          {
+            "url": "https://huggingface.co/unsloth/Ornith-1.0-9B-GGUF/resolve/a674c5a128bb74049b1bb3619f1355073db5b48c/Ornith-1.0-9B-Q4_K_M.gguf",
+            "sha256": "641675b356a4463677a02a0d703f7b571b39f0b747fbd270b379c848edc29e84",
+            "sizeBytes": 5701067872
+          }
+        ]
+      }
+    },
+    {
+      "id": "mimo-v2.6-9b",
+      "label": "MiMo V2.6 Distill 9B",
+      "recommended": {
+        "temperature": 0.6,
+        "topP": 0.95,
+        "source": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B/blob/main/generation_config.json"
+      },
+      "role": "conversation",
+      "validatedAt": "2026-12-11",
+      "sizeBytes": 9527498048,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 12,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 11.4
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "MIT",
+        "url": "https://opensource.org/license/mit"
+      },
+      "note": "Distillé de MiMo V2.6 sur Qwen3.5 9B, en Q8_0 (seule quantification publiée).",
+      "tier": "vram24",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-12-11"
+      },
+      "quantization": "Q8_0",
+      "gguf": {
+        "repo": "ggml-org/MiMo-V2.6-Distill-Qwen-9B-GGUF",
+        "quantization": "Q8_0",
+        "files": [
+          {
+            "url": "https://huggingface.co/ggml-org/MiMo-V2.6-Distill-Qwen-9B-GGUF/resolve/81baddc39bc48924a88e87b8d31aceb03058e559/MiMo-V2.6-Distill-Qwen-9B-Q8_0.gguf",
+            "sha256": "de6dae10334e088876358ef9f574835bb3b401ea2ecf5d6a9473f37894df6b73",
+            "sizeBytes": 9527498048
+          }
+        ]
+      }
+    },
+    {
+      "id": "gemma-4-26b-a4b",
+      "label": "Gemma 4 26B-A4B",
+      "recommended": {
+        "temperature": 1,
+        "topP": 0.95,
+        "source": "https://huggingface.co/google/gemma-4-26B-A4B-it/blob/main/generation_config.json"
+      },
+      "role": "conversation",
+      "validatedAt": "2026-12-11",
+      "sizeBytes": 14249047104,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 15,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 14.6
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      },
+      "note": "Version QAT, 4 milliards de paramètres actifs.",
+      "tier": "vram24",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-12-11"
+      },
+      "quantization": "UD-Q4_K_XL",
+      "gguf": {
+        "repo": "unsloth/gemma-4-26B-A4B-it-qat-GGUF",
+        "quantization": "UD-Q4_K_XL",
+        "files": [
+          {
+            "url": "https://huggingface.co/unsloth/gemma-4-26B-A4B-it-qat-GGUF/resolve/7b92b5b28818151e8669af2e45e88d6086f490dd/gemma-4-26B-A4B-it-qat-UD-Q4_K_XL.gguf",
+            "sha256": "a7c5bc715f5ff8e99a3e8901ce7d2b42b402c669bf24f7c5250747633d0f5891",
+            "sizeBytes": 14249047104
+          }
+        ]
+      }
+    },
+    {
+      "id": "muse-glimmer-30b",
+      "label": "Muse Glimmer 30B",
+      "recommended": {
+        "temperature": 1,
+        "topP": 0.95,
+        "source": "https://huggingface.co/meta-models/Muse-Glimmer-30B/blob/main/generation_config.json"
+      },
+      "role": "conversation",
+      "validatedAt": "2026-12-11",
+      "sizeBytes": 15878222368,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 17,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 16.2
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      },
+      "tier": "vram24",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-12-11"
+      },
+      "quantization": "UD-Q4_K_XL",
+      "gguf": {
+        "repo": "unsloth/Muse-Glimmer-30B-GGUF",
+        "quantization": "UD-Q4_K_XL",
+        "files": [
+          {
+            "url": "https://huggingface.co/unsloth/Muse-Glimmer-30B-GGUF/resolve/faa5b025c584459c13febfa5c59883516710ae39/Muse-Glimmer-30B-UD-Q4_K_XL.gguf",
+            "sha256": "82bece304887a313ece08400bc030f6066c7bff5b906b0cd40308ec8a409fd38",
+            "sizeBytes": 15878222368
+          }
+        ]
+      }
+    },
+    {
+      "id": "qwen3.6-27b",
+      "label": "Qwen3.6 27B",
+      "recommended": {
+        "temperature": 1,
+        "topP": 0.95,
+        "source": "https://huggingface.co/Qwen/Qwen3.6-27B/blob/main/generation_config.json"
+      },
+      "role": "conversation",
+      "validatedAt": "2026-12-11",
+      "sizeBytes": 16817244384,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 21,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 20.2
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      },
+      "note": "Modèle dense : lent s'il déborde en RAM.",
+      "tier": "vram24",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-12-11"
+      },
+      "quantization": "Q4_K_M",
+      "gguf": {
+        "repo": "unsloth/Qwen3.6-27B-GGUF",
+        "quantization": "Q4_K_M",
+        "files": [
+          {
+            "url": "https://huggingface.co/unsloth/Qwen3.6-27B-GGUF/resolve/82d411acf4a06cfb8d9b073a5211bf410bfc29bf/Qwen3.6-27B-Q4_K_M.gguf",
+            "sha256": "5ed60d0af4650a854b1755bd392f9aef4872643dc25a254bc68043fa638392a0",
+            "sizeBytes": 16817244384
+          }
+        ]
+      }
+    },
+    {
+      "id": "gemma-4-31b",
+      "label": "Gemma 4 31B",
+      "recommended": {
+        "temperature": 1,
+        "topP": 0.95,
+        "source": "https://huggingface.co/google/gemma-4-31B-it/blob/main/generation_config.json"
+      },
+      "role": "conversation",
+      "validatedAt": "2026-12-11",
+      "sizeBytes": 18323733440,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 21,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 20.8
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      },
+      "note": "Modèle dense : lent s'il déborde en RAM.",
+      "tier": "vram24",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-12-11"
+      },
+      "quantization": "Q4_K_M",
+      "gguf": {
+        "repo": "unsloth/gemma-4-31B-it-GGUF",
+        "quantization": "Q4_K_M",
+        "files": [
+          {
+            "url": "https://huggingface.co/unsloth/gemma-4-31B-it-GGUF/resolve/c1ac76e99d5513b141e8adde7288b85c3f9c32ec/gemma-4-31B-it-Q4_K_M.gguf",
+            "sha256": "38bd64c852c4b460434cc7162fa9bdcf242faf86502581a754cb72956bb17f84",
+            "sizeBytes": 18323733440
+          }
+        ]
+      }
+    },
+    {
+      "id": "glm-4.7-flash",
+      "label": "GLM-4.7-Flash",
+      "role": "conversation",
+      "validatedAt": "2026-12-11",
+      "sizeBytes": 18312339808,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 21,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 20.9
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "MIT",
+        "url": "https://opensource.org/license/mit"
+      },
+      "note": "MoE de 30 milliards.",
+      "tier": "vram24",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-12-11"
+      },
+      "quantization": "Q4_K_M",
+      "gguf": {
+        "repo": "unsloth/GLM-4.7-Flash-GGUF",
+        "quantization": "Q4_K_M",
+        "files": [
+          {
+            "url": "https://huggingface.co/unsloth/GLM-4.7-Flash-GGUF/resolve/0d32489ecb9db6d2a4fc93bd27ef01519f95474d/GLM-4.7-Flash-Q4_K_M.gguf",
+            "sha256": "29837ed2c0fc5f51981adf8ac8083fcf80743c598381f13e9f06cbad0498b174",
+            "sizeBytes": 18312339808
+          }
+        ]
+      }
+    },
+    {
+      "id": "nemotron-3.5-lightning-30b",
+      "label": "Nemotron 3.5 Lightning 30B-A3B",
+      "recommended": {
+        "temperature": 1,
+        "topP": 0.95,
+        "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16/blob/main/generation_config.json"
+      },
+      "role": "conversation",
+      "validatedAt": "2026-12-11",
+      "sizeBytes": 18898091616,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 22,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 21.4
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "OpenMDW-1.1",
+        "url": "https://openmdw.ai/license/1-1/"
+      },
+      "note": "Hybride Mamba et attention, 3 milliards de paramètres actifs.",
+      "tier": "vram24",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-12-11"
+      },
+      "quantization": "Q4_0",
+      "gguf": {
+        "repo": "ggml-org/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF",
+        "quantization": "Q4_0",
+        "files": [
+          {
+            "url": "https://huggingface.co/ggml-org/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF/resolve/75d8aba6a80eb9481ae3802f39ed8abb06d6e2e0/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-Q4_0.gguf",
+            "sha256": "b09a3de2c7459c63590e23f4ddc52670d12dc7c28fd834e71cb6c917423b133b",
+            "sizeBytes": 18898091616
+          }
+        ]
+      }
+    },
+    {
+      "id": "qwen3.6-35b-a3b",
+      "label": "Qwen3.6 35B-A3B",
+      "recommended": {
+        "temperature": 1,
+        "topP": 0.95,
+        "source": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B/blob/main/generation_config.json"
+      },
+      "role": "conversation",
+      "validatedAt": "2026-12-11",
+      "sizeBytes": 22134528992,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 23,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 22.4
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      },
+      "note": "3 milliards de paramètres actifs : reste rapide en débordant.",
+      "tier": "vram24",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-12-11"
+      },
+      "quantization": "UD-Q4_K_M",
+      "gguf": {
+        "repo": "unsloth/Qwen3.6-35B-A3B-GGUF",
+        "quantization": "UD-Q4_K_M",
+        "files": [
+          {
+            "url": "https://huggingface.co/unsloth/Qwen3.6-35B-A3B-GGUF/resolve/a483e9e6cbd595906af30beda3187c2663a1118c/Qwen3.6-35B-A3B-UD-Q4_K_M.gguf",
+            "sha256": "ac0e2c1189e055faa36eff361580e79c5bd6f8e76bffb4ce547f167d53e31a61",
+            "sizeBytes": 22134528992
+          }
+        ]
+      }
+    },
+    {
+      "id": "qwen3-coder-next-q2",
+      "label": "Qwen3 Coder Next 80B-A3B (2 bits)",
+      "recommended": {
+        "temperature": 1,
+        "topP": 0.95,
+        "source": "https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/main/generation_config.json"
+      },
+      "role": "conversation",
+      "validatedAt": "2026-12-11",
+      "sizeBytes": 26760515584,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 27,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 26.9
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      },
+      "note": "Le meilleur modèle de code pour 16 Go de VRAM et 32 Go de RAM. 2 bits : qualité un peu réduite.",
+      "tier": "vram16-ram32",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-12-11"
+      },
+      "quantization": "UD-Q2_K_XL",
+      "gguf": {
+        "repo": "unsloth/Qwen3-Coder-Next-GGUF",
+        "quantization": "UD-Q2_K_XL",
+        "files": [
+          {
+            "url": "https://huggingface.co/unsloth/Qwen3-Coder-Next-GGUF/resolve/ce09c67b53bc8739eef83fe67b2f5d293c270632/Qwen3-Coder-Next-UD-Q2_K_XL.gguf",
+            "sha256": "0d2a9559ca1f30a1fcba6b8c31947f371e43039ca589fbccc567059a1579dc0d",
+            "sizeBytes": 26760515584
+          }
+        ]
+      }
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "label": "Qwen4 35B-A3B",
+      "recommended": {
+        "temperature": 1,
+        "topP": 0.95,
+        "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/generation_config.json"
+      },
+      "role": "conversation",
+      "validatedAt": "2026-12-11",
+      "sizeBytes": 32036540704,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 32,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 31.6
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      },
+      "note": "3 milliards de paramètres actifs, sorti le 2026-12-03.",
+      "tier": "vram16-ram32",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-12-11"
+      },
+      "quantization": "UD-IQ4_XS",
+      "gguf": {
+        "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+        "quantization": "UD-IQ4_XS",
+        "files": [
+          {
+            "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf",
+            "sha256": "9ac1d6d207656af457571f7acd06896f0af1a71c40cd14ea1c99d2c1d2bd1832",
+            "sizeBytes": 20516282464
+          },
+          {
+            "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/3260a77d6f04ad2a5b227b1915b6a1d148140fad/UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00002-of-00002.gguf",
+            "sha256": "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+            "sizeBytes": 11520258240
+          }
+        ]
+      }
+    },
+    {
+      "id": "qwen3.5-122b-a10b",
+      "label": "Qwen3.5 122B-A10B",
+      "recommended": {
+        "temperature": 0.6,
+        "topP": 0.95,
+        "source": "https://huggingface.co/Qwen/Qwen3.5-122B-A10B/blob/main/generation_config.json"
+      },
+      "role": "conversation",
+      "validatedAt": "2026-12-11",
+      "sizeBytes": 41845347520,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 41,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 41
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      },
+      "note": "Classe serveur, estimé : non mesuré. 10 milliards de paramètres actifs, 2 bits.",
+      "tier": "ram64",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-12-11"
+      },
+      "quantization": "UD-Q2_K_XL",
+      "gguf": {
+        "repo": "unsloth/Qwen3.5-122B-A10B-GGUF",
+        "quantization": "UD-Q2_K_XL",
+        "files": [
+          {
+            "url": "https://huggingface.co/unsloth/Qwen3.5-122B-A10B-GGUF/resolve/51eab4d59d53f573fb9206cb3ce613f1d0aa392b/Qwen3.5-122B-A10B-UD-Q2_K_XL.gguf",
+            "sha256": "be44a62acb10d79f501d75ef3faee0219b50b305352f3db4bad13f76591121bd",
+            "sizeBytes": 41845347520
+          }
+        ]
+      }
+    },
+    {
+      "id": "ornith-1.5-122b",
+      "label": "Ornith 1.5 122B",
+      "recommended": {
+        "temperature": 0.6,
+        "topP": 0.95,
+        "source": "https://huggingface.co/ornith-ai/Ornith-1.5-122B/blob/main/generation_config.json"
+      },
+      "role": "conversation",
+      "validatedAt": "2026-12-11",
+      "sizeBytes": 44533952768,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 44,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 43.5
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "MIT",
+        "url": "https://opensource.org/license/mit"
+      },
+      "note": "Classe serveur, estimé : non mesuré. Dérivé de Qwen3.5 122B-A10B, 2 bits.",
+      "tier": "ram64",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-12-11"
+      },
+      "quantization": "UD-Q2_K_XL",
+      "gguf": {
+        "repo": "unsloth/Ornith-1.5-122B-GGUF",
+        "quantization": "UD-Q2_K_XL",
+        "files": [
+          {
+            "url": "https://huggingface.co/unsloth/Ornith-1.5-122B-GGUF/resolve/745bd742473a6cdddb1c6f78fb9a3b3a9293bd41/Ornith-1.5-122B-UD-Q2_K_XL.gguf",
+            "sha256": "93fb32cfb1c31b34df426b4a41d961bdaffcddbbd217d850262136cf3689ba66",
+            "sizeBytes": 44533952768
+          }
+        ]
+      }
+    },
+    {
+      "id": "qwen3-coder-next",
+      "label": "Qwen3 Coder Next 80B-A3B",
+      "recommended": {
+        "temperature": 1,
+        "topP": 0.95,
+        "source": "https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/main/generation_config.json"
+      },
+      "role": "conversation",
+      "validatedAt": "2026-12-11",
+      "sizeBytes": 48528320544,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 48,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 47.2
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      },
+      "note": "3 milliards de paramètres actifs : utilisable en RAM.",
+      "tier": "ram64",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-12-11"
+      },
+      "quantization": "Q4_K_M",
+      "gguf": {
+        "repo": "unsloth/Qwen3-Coder-Next-GGUF",
+        "quantization": "Q4_K_M",
+        "files": [
+          {
+            "url": "https://huggingface.co/unsloth/Qwen3-Coder-Next-GGUF/resolve/ce09c67b53bc8739eef83fe67b2f5d293c270632/Qwen3-Coder-Next-Q4_K_M.gguf",
+            "sha256": "9e6032d2f3b50a60f17ce8bf5a1d85c71af9b53b89c7978020ae7c660f29b090",
+            "sizeBytes": 48528320544
+          }
+        ]
+      }
+    },
+    {
+      "id": "qwen3-next-80b",
+      "label": "Qwen3-Next 80B-A3B",
+      "recommended": {
+        "temperature": 0.7,
+        "topP": 0.8,
+        "source": "https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct/blob/main/generation_config.json"
+      },
+      "role": "conversation",
+      "validatedAt": "2026-11-11",
+      "sizeBytes": 48506100512,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 52,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 51.7
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      },
+      "note": "Classe serveur, estimé : non mesuré. 3 milliards de paramètres actifs. Cache surestimé (un quart des couches seulement a un cache KV).",
+      "tier": "ram64",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-11-11"
+      },
+      "quantization": "Q4_K_M",
+      "gguf": {
+        "repo": "unsloth/Qwen3-Next-80B-A3B-Instruct-GGUF",
+        "quantization": "Q4_K_M",
+        "files": [
+          {
+            "url": "https://huggingface.co/unsloth/Qwen3-Next-80B-A3B-Instruct-GGUF/resolve/6688872b7a4e5eb8a121ceea08009530a024ba1d/Qwen3-Next-80B-A3B-Instruct-Q4_K_M.gguf",
+            "sha256": "f73551b55e3796526c37772c96227151fa11af328802b8f9865d635104e280fd",
+            "sizeBytes": 48506100512
+          }
+        ]
+      }
+    },
+    {
+      "id": "gpt-oss-120b",
+      "label": "gpt-oss 120B",
+      "role": "conversation",
+      "validatedAt": "2026-11-11",
+      "sizeBytes": 63387346208,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 64,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 64
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      },
+      "note": "Classe serveur, estimé : non mesuré. Un MoE (5 milliards de paramètres actifs) : lent mais utilisable en RAM. Licence lue sur le dépôt Hugging Face.",
+      "tier": "ram64",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-11-11"
+      },
+      "quantization": "MXFP4",
+      "gguf": {
+        "repo": "ggml-org/gpt-oss-120b-GGUF",
+        "quantization": "MXFP4",
+        "files": [
+          {
+            "url": "https://huggingface.co/ggml-org/gpt-oss-120b-GGUF/resolve/7200b74bea78b0a2964ef9f3897eefa401e890ff/gpt-oss-120b-MXFP4.gguf",
+            "sha256": "582bd40f6886200101f4c4ed9f25f3fe80cc14c86e9e2b37746cd8904a0c622d",
+            "sizeBytes": 63387346208
+          }
+        ]
+      }
+    },
+    {
+      "id": "qwen3.8-flash-next",
+      "label": "Qwen3.8-Flash-Next",
+      "recommended": {
+        "temperature": 1,
+        "topP": 0.95,
+        "source": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next/blob/main/generation_config.json"
+      },
+      "role": "conversation",
+      "validatedAt": "2026-12-11",
+      "sizeBytes": 79580752666,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 77,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 76.1
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "Qwen Community 1.0",
+        "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next/blob/main/LICENSE"
+      },
+      "note": "Classe serveur, estimé. Licence Qwen Community : usage commercial permis, sauf service de modèle ou d'assistant de code, à lire avant.",
+      "tier": "ram128",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-12-11"
+      },
+      "quantization": "UD-Q2_K_XL",
+      "gguf": {
+        "repo": "unsloth/Qwen3.8-Flash-Next-GGUF",
+        "quantization": "UD-Q2_K_XL",
+        "files": [
+          {
+            "url": "https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF/resolve/f5d175de2cf7f720d45d6064019a81fcf056e986/UD-Q2_K_XL/Qwen3.8-Flash-Next-UD-Q2_K_XL-00001-of-00004.gguf",
+            "sha256": "297e174dc185f2bf3ab1856461059cb8a05aa741bc27edf42461cde87e5420af",
+            "sizeBytes": 10946618
+          },
+          {
+            "url": "https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF/resolve/f5d175de2cf7f720d45d6064019a81fcf056e986/UD-Q2_K_XL/Qwen3.8-Flash-Next-UD-Q2_K_XL-00002-of-00004.gguf",
+            "sha256": "a4782511810bb61bd6b3236607a0aad05b1bfa04b90356defd202bb17e7db16d",
+            "sizeBytes": 49732486272
+          },
+          {
+            "url": "https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF/resolve/f5d175de2cf7f720d45d6064019a81fcf056e986/UD-Q2_K_XL/Qwen3.8-Flash-Next-UD-Q2_K_XL-00003-of-00004.gguf",
+            "sha256": "4dffc4a1cea7ad484f2d5c711b747840e459b040b636cc8ddaa524d01e60662e",
+            "sizeBytes": 1037181344
+          },
+          {
+            "url": "https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF/resolve/f5d175de2cf7f720d45d6064019a81fcf056e986/UD-Q2_K_XL/Qwen3.8-Flash-Next-UD-Q2_K_XL-00004-of-00004.gguf",
+            "sha256": "5de8b5dbf89409acc39468decafd4a4a95b13c29d88a14b0356107897829ec36",
+            "sizeBytes": 28800138432
+          }
+        ]
+      }
+    },
+    {
+      "id": "glm-4.5-air",
+      "label": "GLM-4.5-Air",
+      "role": "conversation",
+      "validatedAt": "2026-11-11",
+      "sizeBytes": 72975748384,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 80,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 80
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "MIT",
+        "url": "https://opensource.org/license/mit"
+      },
+      "note": "Classe serveur, estimé : non mesuré. 12 milliards de paramètres actifs, deux fichiers.",
+      "tier": "ram128",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-11-11"
+      },
+      "quantization": "Q4_K_M",
+      "gguf": {
+        "repo": "unsloth/GLM-4.5-Air-GGUF",
+        "quantization": "Q4_K_M",
+        "files": [
+          {
+            "url": "https://huggingface.co/unsloth/GLM-4.5-Air-GGUF/resolve/506d64aa8c5cfe9dbbf00bc7a15739438f83204d/Q4_K_M/GLM-4.5-Air-Q4_K_M-00001-of-00002.gguf",
+            "sha256": "3e7e5d25a6db33b7c90f8c5203d6f490d6c0a4f04a46f228af0e33727db5df5e",
+            "sizeBytes": 50000746752
+          },
+          {
+            "url": "https://huggingface.co/unsloth/GLM-4.5-Air-GGUF/resolve/506d64aa8c5cfe9dbbf00bc7a15739438f83204d/Q4_K_M/GLM-4.5-Air-Q4_K_M-00002-of-00002.gguf",
+            "sha256": "ac6e50523d45c53faf3bf72d8fe109f3dd54bc6abe98a7773a3636112ead82a6",
+            "sizeBytes": 22975001632
+          }
+        ]
+      }
+    },
+    {
+      "id": "deepseek-v4-flash",
+      "label": "DeepSeek-V4-Flash",
+      "recommended": {
+        "temperature": 1,
+        "topP": 1,
+        "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731/blob/main/generation_config.json"
+      },
+      "role": "conversation",
+      "validatedAt": "2026-12-11",
+      "sizeBytes": 96832508352,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 97,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 96.1
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "MIT",
+        "url": "https://opensource.org/license/mit"
+      },
+      "note": "Classe serveur, estimé : non mesuré. 2 bits, trois fichiers.",
+      "tier": "ram128",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-12-11"
+      },
+      "quantization": "UD-Q2_K_XL",
+      "gguf": {
+        "repo": "unsloth/DeepSeek-V4-Flash-0731-GGUF",
+        "quantization": "UD-Q2_K_XL",
+        "files": [
+          {
+            "url": "https://huggingface.co/unsloth/DeepSeek-V4-Flash-0731-GGUF/resolve/fbbb5b93fb787c21338159b0af3318bb3f4d9768/UD-Q2_K_XL/DeepSeek-V4-Flash-0731-UD-Q2_K_XL-00001-of-00003.gguf",
+            "sha256": "de65c5bb660817b95cc281bf54935f9d1bcc3b22535f2eae63b35a14c7c5724b",
+            "sizeBytes": 5257664
+          },
+          {
+            "url": "https://huggingface.co/unsloth/DeepSeek-V4-Flash-0731-GGUF/resolve/fbbb5b93fb787c21338159b0af3318bb3f4d9768/UD-Q2_K_XL/DeepSeek-V4-Flash-0731-UD-Q2_K_XL-00002-of-00003.gguf",
+            "sha256": "c8728a298862cd8736782e2e4056e5e3e03c415ba552a38173264494e41ef327",
+            "sizeBytes": 49437013568
+          },
+          {
+            "url": "https://huggingface.co/unsloth/DeepSeek-V4-Flash-0731-GGUF/resolve/fbbb5b93fb787c21338159b0af3318bb3f4d9768/UD-Q2_K_XL/DeepSeek-V4-Flash-0731-UD-Q2_K_XL-00003-of-00003.gguf",
+            "sha256": "a4bae0788c025c1b2388754592c98fefa1372981748ac9875039bf6a30e6eeb4",
+            "sizeBytes": 47390237120
+          }
+        ]
+      }
+    },
+    {
+      "id": "glm-5.3-flash",
+      "label": "GLM-5.3-Flash",
+      "recommended": {
+        "temperature": 1,
+        "topP": 0.95,
+        "source": "https://huggingface.co/zai-org/GLM-5.3-Flash/blob/main/generation_config.json"
+      },
+      "role": "conversation",
+      "validatedAt": "2026-12-11",
+      "sizeBytes": 108720071552,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 103,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 102.6
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "MIT",
+        "url": "https://opensource.org/license/mit"
+      },
+      "note": "Classe serveur, estimé : non mesuré. 2 bits, quatre fichiers.",
+      "tier": "ram128",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-12-11"
+      },
+      "quantization": "UD-Q2_K_XL",
+      "gguf": {
+        "repo": "unsloth/GLM-5.3-Flash-GGUF",
+        "quantization": "UD-Q2_K_XL",
+        "files": [
+          {
+            "url": "https://huggingface.co/unsloth/GLM-5.3-Flash-GGUF/resolve/a38483c8cd5df544f53d70fb281afe97369d5ab6/UD-Q2_K_XL/GLM-5.3-Flash-UD-Q2_K_XL-00001-of-00004.gguf",
+            "sha256": "2f32eba33ebc75a715e9c85a010faac4c67542e38e8970bd961d544bfe815f9e",
+            "sizeBytes": 9429984
+          },
+          {
+            "url": "https://huggingface.co/unsloth/GLM-5.3-Flash-GGUF/resolve/a38483c8cd5df544f53d70fb281afe97369d5ab6/UD-Q2_K_XL/GLM-5.3-Flash-UD-Q2_K_XL-00002-of-00004.gguf",
+            "sha256": "f4a9e1ab13d5d9620f5590c9a4aba4c169e6707a1554f3be3fe3112f80a66825",
+            "sizeBytes": 49294975936
+          },
+          {
+            "url": "https://huggingface.co/unsloth/GLM-5.3-Flash-GGUF/resolve/a38483c8cd5df544f53d70fb281afe97369d5ab6/UD-Q2_K_XL/GLM-5.3-Flash-UD-Q2_K_XL-00003-of-00004.gguf",
+            "sha256": "330a8ad76c787b3ab6df062dd30abea7aafe6a0e3d5860e8720dfa4abb2434a5",
+            "sizeBytes": 49949266048
+          },
+          {
+            "url": "https://huggingface.co/unsloth/GLM-5.3-Flash-GGUF/resolve/a38483c8cd5df544f53d70fb281afe97369d5ab6/UD-Q2_K_XL/GLM-5.3-Flash-UD-Q2_K_XL-00004-of-00004.gguf",
+            "sha256": "5c294f42edc5d69cf00a79ab444e61f0742e9933105fc5c85f97da54dab8946f",
+            "sizeBytes": 9466399584
+          }
+        ]
+      }
+    },
+    {
+      "id": "minimax-m2",
+      "label": "MiniMax M2",
+      "recommended": {
+        "temperature": 1,
+        "topP": 0.95,
+        "source": "https://huggingface.co/MiniMaxAI/MiniMax-M2/blob/main/generation_config.json"
+      },
+      "role": "conversation",
+      "validatedAt": "2026-11-11",
+      "sizeBytes": 138342385120,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 145,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 144.8
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "Modified MIT",
+        "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2"
+      },
+      "note": "Classe serveur, estimé : non mesuré. 10 milliards de paramètres actifs. Licence « Modified MIT » : à lire sur la page du modèle avant un usage commercial.",
+      "tier": "ram256+",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-11-11"
+      },
+      "quantization": "Q4_K_M",
+      "gguf": {
+        "repo": "unsloth/MiniMax-M2-GGUF",
+        "quantization": "Q4_K_M",
+        "files": [
+          {
+            "url": "https://huggingface.co/unsloth/MiniMax-M2-GGUF/resolve/06e952eab9e8e136847e9df067a0032582696778/Q4_K_M/MiniMax-M2-Q4_K_M-00001-of-00003.gguf",
+            "sha256": "ed85df4bed999b9c30ecaef9edc3217206b2e6b0e304e52bbf0c737e4c1fc919",
+            "sizeBytes": 49386415584
+          },
+          {
+            "url": "https://huggingface.co/unsloth/MiniMax-M2-GGUF/resolve/06e952eab9e8e136847e9df067a0032582696778/Q4_K_M/MiniMax-M2-Q4_K_M-00002-of-00003.gguf",
+            "sha256": "4a25cc6787ace8cec20f1799151bbd3b43d7e9c2bf20a3e73b91a2c8693bf355",
+            "sizeBytes": 49712985440
+          },
+          {
+            "url": "https://huggingface.co/unsloth/MiniMax-M2-GGUF/resolve/06e952eab9e8e136847e9df067a0032582696778/Q4_K_M/MiniMax-M2-Q4_K_M-00003-of-00003.gguf",
+            "sha256": "58369de8424f885ae73de33343260574623d40e21741dd27e31510e4b184867d",
+            "sizeBytes": 39242984096
+          }
+        ]
+      }
+    },
+    {
+      "id": "qwen3-coder-480b",
+      "label": "Qwen3 Coder 480B-A35B",
+      "recommended": {
+        "temperature": 0.7,
+        "topP": 0.8,
+        "source": "https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct/blob/main/generation_config.json"
+      },
+      "role": "conversation",
+      "validatedAt": "2026-11-11",
+      "sizeBytes": 180294643936,
+      "contextTokens": 65536,
+      "minVramGiB": 0,
+      "minRamGiB": 184,
+      "memory": {
+        "vramGiB": 0,
+        "ramGiB": 183.9
+      },
+      "minEngineVersion": "0.40.11",
+      "license": {
+        "spdx": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      },
+      "note": "Classe serveur, estimé : non mesuré. 35 milliards de paramètres actifs, quantification à 2 bits : qualité réduite, quatre fichiers.",
+      "tier": "ram256+",
+      "measurement": {
+        "status": "estimated",
+        "machine": "Calcul, aucune mesure",
+        "at": "2026-11-11"
+      },
+      "quantization": "UD-Q2_K_XL",
+      "gguf": {
+        "repo": "unsloth/Qwen3-Coder-480B-A35B-Instruct-GGUF",
+        "quantization": "UD-Q2_K_XL",
+        "files": [
+          {
+            "url": "https://huggingface.co/unsloth/Qwen3-Coder-480B-A35B-Instruct-GGUF/resolve/b86deeefd82f1a3374c5536dfc1dd0ce27ac092d/UD-Q2_K_XL/Qwen3-Coder-480B-A35B-Instruct-UD-Q2_K_XL-00001-of-00004.gguf",
+            "sha256": "1397dab16f63440b9e9da5311fc303da200296d9c4b9abafb9fe34ea16d280e6",
+            "sizeBytes": 49584600608
+          },
+          {
+            "url": "https://huggingface.co/unsloth/Qwen3-Coder-480B-A35B-Instruct-GGUF/resolve/b86deeefd82f1a3374c5536dfc1dd0ce27ac092d/UD-Q2_K_XL/Qwen3-Coder-480B-A35B-Instruct-UD-Q2_K_XL-00002-of-00004.gguf",
+            "sha256": "4c4c0726001fa3120d0b7f38bc9954cc14ac4c91ea04ab30b3378c06ca8c04c5",
+            "sizeBytes": 49008188576
+          },
+          {
+            "url": "https://huggingface.co/unsloth/Qwen3-Coder-480B-A35B-Instruct-GGUF/resolve/b86deeefd82f1a3374c5536dfc1dd0ce27ac092d/UD-Q2_K_XL/Qwen3-Coder-480B-A35B-Instruct-UD-Q2_K_XL-00003-of-00004.gguf",
+            "sha256": "22b20f31c990a0ea2cd6fdfb0f8edf86fc3dcea2472bffc4fa64335c35cf37da",
+            "sizeBytes": 49957975808
+          },
+          {
+            "url": "https://huggingface.co/unsloth/Qwen3-Coder-480B-A35B-Instruct-GGUF/resolve/b86deeefd82f1a3374c5536dfc1dd0ce27ac092d/UD-Q2_K_XL/Qwen3-Coder-480B-A35B-Instruct-UD-Q2_K_XL-00004-of-00004.gguf",
+            "sha256": "158d2968112df576bf658d8d34eab683542c742374daf88d277cbf9e037dc189",
+            "sizeBytes": 31743878944
+          }
+        ]
+      }
+    },
+    {
+      "id": "qwen3-embedding-0.6b",
+      "label": "Qwen3 Embedding 0.6B",
+      "role": "embedding",
+      "validatedAt": "2026-10-26",
+      "sizeBytes": 639150858,
+      "contextTokens": 32768,
+      "minVramGiB": 1,
+      "minRamGiB": 4,
+      "memory": {
+        "vramGiB": 0.8,
+        "ramGiB": 0
+      },
+      "minEngineVersion": "0.30.0",
+      "license": {
+        "spdx": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      },
+      "note": "Embeddings des index locaux (T26). Mémoire estimée, non mesurée.",
+      "embedding": {
+        "queryPrefix": "Instruct: Given a search query, retrieve relevant passages that answer the query\nQuery:",
+        "documentPrefix": "",
+        "dimensions": 1024,
+        "maxContextTokens": 32768
+      },
+      "ollama": {
+        "name": "qwen3-embedding:0.6b",
+        "digest": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d",
+        "previousDigests": []
+      },
+      "gguf": {
+        "repo": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "quantization": "Q8_0",
+        "files": [
+          {
+            "url": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B-GGUF/resolve/370f27d7550e0def9b39c1f16d3fbaa13aa67728/Qwen3-Embedding-0.6B-Q8_0.gguf",
+            "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+            "sizeBytes": 639150592
+          }
+        ]
+      }
+    }
+  ]
+}
